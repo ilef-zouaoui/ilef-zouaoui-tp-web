@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dar El Mida | Restaurant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#accueil" class="logo">
+                <span>✦</span> Chez Ilef
+            </a>
+
+            <button id="menu-toggle" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#carte">Notre carte</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- ACCUEIL -->
+    <section class="hero" id="accueil">
+
+        <div class="hero-content">
+
+            <p class="subtitle">✦ BIENVENUE CHEZ NOUS ✦</p>
+
+            <h1>Chez Ilef</h1>
+
+            <h2>Le goût de la tradition</h2>
+
+            <p class="hero-description">
+                Découvrez une cuisine tunisienne et internationale,
+                préparée avec passion et des ingrédients frais.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#carte" class="btn btn-primary">
+                    Découvrir la carte
+                </a>
+
+                <a href="#reservation" class="btn btn-outline">
+                    Réserver une table
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services">
+
+        <div class="service">
+            <span>🍽️</span>
+            <h3>Cuisine authentique</h3>
+            <p>Des saveurs uniques</p>
+        </div>
+
+        <div class="service">
+            <span>🌿</span>
+            <h3>Produits frais</h3>
+            <p>Une qualité exceptionnelle</p>
+        </div>
+
+        <div class="service">
+            <span>👨‍🍳</span>
+            <h3>Chefs passionnés</h3>
+            <p>Un savoir-faire artisanal</p>
+        </div>
+
+    </section>
+
+    <!-- CARTE -->
+    <section class="menu-section" id="carte">
+
+        <div class="section-heading">
+            <p class="subtitle">✦ NOS SPÉCIALITÉS ✦</p>
+            <h2>Notre carte</h2>
+            <div class="decoration"></div>
+            <p>Découvrez nos délicieux plats.</p>
+        </div>
+
+        <!-- FILTRES -->
+        <div class="filters">
+
+            <button class="filter active" data-filter="all">
+                Tous les plats
+            </button>
+
+            <button class="filter" data-filter="tunisien">
+                Cuisine tunisienne
+            </button>
+
+            <button class="filter" data-filter="international">
+                Cuisine internationale
+            </button>
+
+        </div>
+
+        <div class="menu-grid">
+
+            <!-- SALADE -->
+            <article class="dish" data-category="tunisien">
+
+                <div class="dish-image">
+                    <img src="https://images.openai.com/static-rsc-4/0H5MoRhIi1Hzz_oAjdPNPZNsoZEP9FNLdn7mLQk-ivYfid96360dtG9JpiR2mlOyPKlCmyMA28SV5B70E9on9p6ijP4PpfHzTmohaBfmTE3KI1Noh2VQ9uXFSeLODCL_wq3wB-2lQ9NGpMiLmL4k1O5V7W8WpzGdabQwU43w0utESnGTiiE9cljmNUEYijIf?purpose=fullsize"
+                         alt="Salade méchouia">
+                    <span class="tag">Traditionnel</span>
+                </div>
+
+                <div class="dish-content">
+                    <h3>Salade Méchouia</h3>
+                    <p>
+                        Poivrons et tomates grillés,
+                        thon, œufs et huile d'olive.
+                    </p>
+
+                    <div class="dish-bottom">
+                        <span class="price">12 DT</span>
+                        <span class="rating">★★★★★</span>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- KAFTEJI -->
+            <article class="dish" data-category="tunisien">
+
+                <div class="dish-image">
+                    <img src="https://images.openai.com/static-rsc-4/AzbuhVOqvN2ZT8X1t1T1jWcrkTbQ-TSasTpgkMEJYgHL02eN9thaa0hPCYGbK_2808Fc_hl8C6Jy1JtMIuYAAemCt-ZvnGSZiyLOdf2qT44ejcHQsjuQTiTcb39qoJC6fnhhLywGyT5TyyZDJpvVZ4PePWk0NczLJ6pB1zRYAFyGW9YMy2ZIcP1cvjBxbpMb?purpose=fullsize"
+                         alt="Kafteji">
+                    <span class="tag">Tunisien</span>
+                </div>
+
+                <div class="dish-content">
+                    <h3>Kafteji</h3>
+                    <p>
+                        Légumes frits, œufs et épices
+                        selon la recette tunisienne.
+                    </p>
+
+                    <div class="dish-bottom">
+                        <span class="price">15 DT</span>
+                        <span class="rating">★★★★★</span>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- SPAGHETTI -->
+            <article class="dish" data-category="international">
+
+                <div class="dish-image">
+                    <img src="https://images.openai.com/static-rsc-4/H4tQXTgmflOliCXXmVq1dRkj8SCFYgT7l7F5eFJImzIBeC-VHfUbuMc3Sh2q5msCBJXk3RWnrwYbMjRk_ON6TIL3mdICBOJX2mH-uVtJSKGNRmXX25nBxfjELEOHPT6UfFy56wI6rSEMO6EHU6RuGt0ynqBhoc0oRLDEAh-9POCitEekiwZw3P910bMZu1Ps?purpose=fullsize"
+                         alt="Spaghetti">
+                    <span class="tag">Italien</span>
+                </div>
+
+                <div class="dish-content">
+                    <h3>Spaghetti</h3>
+                    <p>
+                        Pâtes fraîches, sauce tomate
+                        maison et fromage fondant.
+                    </p>
+
+                    <div class="dish-bottom">
+                        <span class="price">22 DT</span>
+                        <span class="rating">★★★★★</span>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- COUSCOUS -->
+            <article class="dish" data-category="tunisien">
+
+                <div class="dish-image">
+                    <img src="https://images.openai.com/static-rsc-4/ICmL-nYPcjopdXBDZhR39IioJkM29iR6iLVbmkghRtWs1uDTjN64sQCghFbwrkLwY9JSxPZSXV39aZxnoM8tGHdu3GuE_Q5MLb_szRcyxEu4IwbFh5cn9wf1PeYg7zhgbzRztSK-nBbdt5KUvubFtB0pp7agSYtSHS335aalN0SRjO-AgpFbwpvyi-0yKZtC?purpose=fullsize"
+                         alt="Couscous">
+                    <span class="tag">Spécialité</span>
+                </div>
+
+                <div class="dish-content">
+                    <h3>Couscous Tunisien</h3>
+                    <p>
+                        Semoule fine, légumes, viande
+                        et sauce traditionnelle.
+                    </p>
+
+                    <div class="dish-bottom">
+                        <span class="price">28 DT</span>
+                        <span class="rating">★★★★★</span>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- PIZZA -->
+            <article class="dish" data-category="international">
+
+                <div class="dish-image">
+                    <img src="https://images.openai.com/static-rsc-4/0R3aNgvVnLG3fGXxtqkO9HfSmdMmHEjlU4-xikbYWRqC1k2ryMOP5fO2eUHCfSxM2es9uXldCqRoNZciJb3aA4HYe7htZ2_rjhOqZ3K0gWrSNveA9ZVuaikMx2wbozq0KkCXho5WHM9fYzyLVZUstd7h2pZyOTy3X3GwuQm9-mraSgc6kGaHVNyupyW2pqw5?purpose=fullsize"alt="Pizza">
+                    <span class="tag">Populaire</span>
+                </div>
+
+                <div class="dish-content">
+                    <h3>Pizza Royale</h3>
+                    <p>
+                        Pizza gourmande, mozzarella,
+                        tomates et garniture fraîche.
+                    </p>
+
+                    <div class="dish-bottom">
+                        <span class="price">25 DT</span>
+                        <span class="rating">★★★★★</span>
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- A PROPOS -->
+    <section class="about" id="apropos">
+
+        <div class="about-image">
+            <img src="images/accueil.jpg"
+                 alt="Ambiance du restaurant">
+        </div>
+
+        <div class="about-content">
+
+            <p class="subtitle">✦ NOTRE HISTOIRE ✦</p>
+
+            <h2>À propos de nous</h2>
+
+            <div class="decoration"></div>
+
+            <p>
+                Dar El Mida est un restaurant qui célèbre
+                la richesse de la cuisine tunisienne et
+                internationale.
+            </p>
+
+            <p>
+                Notre mission est de vous offrir une expérience
+                gastronomique exceptionnelle dans une ambiance
+                chaleureuse et raffinée.
+            </p>
+
+            <a href="#reservation" class="btn btn-primary">
+                Réserver maintenant
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="reservation" id="reservation">
+
+        <div class="section-heading">
+
+            <p class="subtitle">✦ UNE TABLE VOUS ATTEND ✦</p>
+
+            <h2>Réserver une table</h2>
+
+            <div class="decoration"></div>
+
+            <p>Remplissez le formulaire de réservation.</p>
+
+        </div>
+
+        <form id="reservation-form">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom"
+                           placeholder="Votre nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone"
+                           placeholder="Votre téléphone" required>
+                </div>
+
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="personnes">Nombre de personnes</label>
+
+                    <select id="personnes" required>
+                        <option value="">Choisir</option>
+                        <option value="1">1 personne</option>
+                        <option value="2">2 personnes</option>
+                        <option value="3">3 personnes</option>
+                        <option value="4">4 personnes</option>
+                        <option value="5">5 personnes</option>
+                        <option value="6">6 personnes</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="heure">Heure</label>
+                <input type="time" id="heure" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Confirmer la réservation
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <div class="footer-grid">
+
+            <div>
+                <h2>✦ Dar El Mida</h2>
+                <p>Le goût de la tradition.</p>
+            </div>
+
+            <div>
+                <h3>Navigation</h3>
+                <a href="#accueil">Accueil</a>
+                <a href="#carte">Notre carte</a>
+                <a href="#reservation">Réservation</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>📍 Tunis, Tunisie</p>
+                <p>📞 +216 20 000 000</p>
+                <p>✉ contact@darelmida.tn</p>
+            </div>
+
+            <div>
+                <h3>Horaires</h3>
+                <p>Lundi - Dimanche</p>
+                <p>10h00 - 23h00</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Dar El Mida — Tous droits réservés.
+        </div>
+
+    </footer>
+
+    <button id="back-top" aria-label="Retour en haut">↑</button>
+
+</body>
+</html>

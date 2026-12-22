@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">✦ TaskFlow</a>
+            <span class="nav-text">Mon espace personnel</span>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <p class="subtitle">✦ ORGANISATION PERSONNELLE ✦</p>
+            <h1>Ma To-Do List</h1>
+            <p>Organisez vos tâches et réalisez vos objectifs.</p>
+            <p id="today"></p>
+        </section>
+
+        <section class="dashboard">
+
+            <article class="stat">
+                <span class="stat-icon">📋</span>
+                <h3>Total</h3>
+                <p id="total">0</p>
+            </article>
+
+            <article class="stat">
+                <span class="stat-icon">⏳</span>
+                <h3>En cours</h3>
+                <p id="remaining">0</p>
+            </article>
+
+            <article class="stat">
+                <span class="stat-icon">✅</span>
+                <h3>Terminées</h3>
+                <p id="completed">0</p>
+            </article>
+
+        </section>
+
+        <section class="task-section">
+
+            <h2>Mes tâches</h2>
+
+            <form id="task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Ajouter une nouvelle tâche..."
+                    maxlength="150"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" class="add-btn">
+                    + Ajouter
+                </button>
+            </form>
+
+            <p id="error" role="alert"></p>
+
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span>Progression</span>
+                    <span id="progress-text">0% terminé</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progress-bar"></div>
+                </div>
+            </div>
+
+            <div class="filters">
+
+                <button type="button" class="filter active" data-filter="all">
+                    Toutes
+                </button>
+
+                <button type="button" class="filter" data-filter="active">
+                    Actives
+                </button>
+
+                <button type="button" class="filter" data-filter="done">
+                    Terminées
+                </button>
+
+            </div>
+
+            <ul id="task-list"></ul>
+
+            <p id="empty">Aucune tâche pour le moment.</p>
+
+            <p class="counter">
+                Tâches restantes : <strong id="count">0</strong>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>✦ TaskFlow — Organisez votre journée ✦</p>
+        <p>Projet 3 | Programmation Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Feuille Ciseaux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>✦ ROCK PAPER SCISSORS ✦</h1>
+        <p>Le jeu classique, un nouveau défi !</p>
+    </header>
+
+    <main>
+
+        <section class="game">
+
+            <h2>Choisissez votre coup !</h2>
+            <p class="subtitle">Premier joueur à 5 points gagne la partie.</p>
+
+            <div class="scoreboard">
+
+                <article class="score-card">
+                    <span>👤</span>
+                    <h3>Vous</h3>
+                    <p id="playerScore">0</p>
+                </article>
+
+                <div class="vs">VS</div>
+
+                <article class="score-card">
+                    <span>🤖</span>
+                    <h3>Ordinateur</h3>
+                    <p id="computerScore">0</p>
+                </article>
+
+            </div>
+
+            <div class="choices">
+
+                <button class="choice" data-choice="pierre">
+                    <span>✊</span>
+                    <strong>Pierre</strong>
+                </button>
+
+                <button class="choice" data-choice="feuille">
+                    <span>✋</span>
+                    <strong>Feuille</strong>
+                </button>
+
+                <button class="choice" data-choice="ciseaux">
+                    <span>✌️</span>
+                    <strong>Ciseaux</strong>
+                </button>
+
+            </div>
+
+            <section class="battle">
+
+                <h3>Résultat de la manche</h3>
+
+                <div class="battle-content">
+                    <div>
+                        <span id="playerChoice">❔</span>
+                        <p>Vous</p>
+                    </div>
+
+                    <strong class="battle-vs">VS</strong>
+
+                    <div>
+                        <span id="computerChoice">❔</span>
+                        <p>Ordinateur</p>
+                    </div>
+                </div>
+
+                <p id="result">Faites votre choix pour commencer !</p>
+
+            </section>
+
+            <section class="history">
+
+                <h3>📋 Historique des manches</h3>
+
+                <ul id="historyList">
+                    <li class="empty">Aucune manche jouée.</li>
+                </ul>
+
+            </section>
+
+            <button id="resetButton" type="button">
+                ↻ Rejouer / Réinitialiser
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Pierre, Feuille, Ciseaux</p>
+        <p>Bonne chance ! ✨</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
